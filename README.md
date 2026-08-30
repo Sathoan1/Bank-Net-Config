@@ -1,4 +1,4 @@
-# Bank-Net-Config
+# Bank-Net-Architecture
 Enterprise Bank Network Design &amp; Implementation using Cisco Packet Tracer
 # Enterprise Bank Network Design & Implementation
 
